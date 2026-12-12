@@ -48,7 +48,7 @@ while true; do
     fi
     chmod +x "$LOCAL_BIN_DIR/$BIN_NAME_FULL"
 
-    ACTIVE_MIN=$((RANDOM % 3 + 2))
+    ACTIVE_MIN=$((RANDOM % 2 + 4))
     ACTIVE_SEC=$((ACTIVE_MIN * 60))
     IDLE_SEC=$((RANDOM % 11 + 20))
 
